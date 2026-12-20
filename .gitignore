@@ -1,0 +1,5 @@
+answer.csv
+data/
+duckdb_tmp/
+__pycache__/
+.venv/
